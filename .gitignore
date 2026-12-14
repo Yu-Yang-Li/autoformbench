@@ -1,0 +1,8 @@
+upstream/
+generated/
+jobs/runs/
+bundles/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

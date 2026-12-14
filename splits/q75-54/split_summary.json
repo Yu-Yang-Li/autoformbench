@@ -1,0 +1,91 @@
+{
+  "name": "AutoformBench_Q75_54",
+  "rule": "Single-target dedup (229), Astra-solved Q1/Q2/Q3 (LOC <= 487), textbook-disjoint 11 train / 10 test books, book-stratified round-robin with sha256('autoformbench-q75-54-v1/' + problem_id), 9+9+9 per split.",
+  "seed_tag": "autoformbench-q75-54-v1/",
+  "textbook_overlap": 0,
+  "train": {
+    "count": 27,
+    "books": [
+      "algebraic_topology_i",
+      "double_hecke_algebras",
+      "elliptic_curves",
+      "functions_of_a_complex_variable",
+      "generalized_low_rank_models",
+      "graph_theory_and_additive_combinatorics",
+      "high_dimensional_statistics",
+      "noncommutative_algebra",
+      "optimizing_with_sparsity_inducing_penalties",
+      "stacks_project",
+      "theory_of_computation"
+    ],
+    "n_books": 11,
+    "branches": [
+      "代数",
+      "代数拓扑",
+      "优化与运筹",
+      "分析",
+      "算术几何与椭圆曲线",
+      "组合与图论",
+      "统计",
+      "范畴与层论",
+      "表示论与代数",
+      "计算理论"
+    ],
+    "n_branches": 10,
+    "strata_counts": {
+      "Q1": 9,
+      "Q2": 9,
+      "Q3": 9
+    },
+    "strata_median_loc": {
+      "Q1": 36,
+      "Q2": 238,
+      "Q3": 404
+    },
+    "overall_median_loc": 238
+  },
+  "test": {
+    "count": 27,
+    "books": [
+      "algebraic_combinatorics",
+      "buildings",
+      "differential_analysis",
+      "introduction_to_arithmetic_geometry",
+      "introduction_to_pdes",
+      "learning_with_submodular_functions",
+      "lie_groups_lie_algebras",
+      "number_theory_i",
+      "tensor_categories",
+      "theory_of_probability"
+    ],
+    "n_books": 10,
+    "branches": [
+      "代数",
+      "优化与运筹",
+      "偏微分方程",
+      "分析",
+      "数论",
+      "概率",
+      "算术几何与椭圆曲线",
+      "组合与图论",
+      "范畴与层论"
+    ],
+    "n_branches": 9,
+    "strata_counts": {
+      "Q1": 9,
+      "Q2": 9,
+      "Q3": 9
+    },
+    "strata_median_loc": {
+      "Q1": 116,
+      "Q2": 234,
+      "Q3": 343
+    },
+    "overall_median_loc": 234
+  },
+  "sha256": {
+    "train.txt": "1eb794202a475b9651bb318356485cb2d0d7351f6150051f6a6cb76d8cd1a1f6",
+    "test.txt": "eff160a76129eb46e81c92bb29c6cb30a9de389ce97f97bbfc8d1c2a011ce0cc",
+    "split_manifest.csv": "a42dd41a01f705eeb9baaf1e63914a976a00a475ffaff9536aaf9a80b0534291"
+  }
+}

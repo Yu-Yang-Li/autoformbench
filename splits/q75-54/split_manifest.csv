@@ -1,0 +1,55 @@
+split,stratum,problem_id,book,textbook,branch,target_count,pass_models_of_9,astra_added_loc,ds_passed_full,ds_turns_full,ds_cost_usd_full,opus5_turns_full,g37_turns_full,sol_turns_full
+train,Q1,alg_top_theorem52_integral,algebraic_topology_i,Lectures on Algebraic Topology,代数拓扑,1,9,3,true,94,0.2458,13,27,17
+train,Q1,complex_var_casorati_weierstrass,functions_of_a_complex_variable,Functions of a Complex Variable,分析,1,9,45,true,40,0.2067,12,73,24
+train,Q1,computation_Slide99_HALT_TM_undecidable,theory_of_computation,Introduction to the Theory of Computation,计算理论,1,9,4,true,29,0.0527,11,18,14
+train,Q1,elliptic_theorem_4_17,elliptic_curves,Elliptic Curves,算术几何与椭圆曲线,1,9,51,true,40,0.1866,34,76,43
+train,Q1,high_dim_stats_theorem_1_13,high_dimensional_statistics,High-Dimensional Statistics,统计,1,9,116,true,78,0.5148,20,49,31
+train,Q1,high_dim_stats_theorem_1_14,high_dimensional_statistics,High-Dimensional Statistics,统计,1,9,146,true,103,0.8922,40,96,38
+train,Q1,noncomm_alg_proposition_6_5,noncommutative_algebra,Noncommutative Algebra,代数,1,9,6,true,15,0.0291,9,15,11
+train,Q1,noncomm_alg_theorem_3_3_density,noncommutative_algebra,Noncommutative Algebra,代数,1,9,10,true,78,0.6286,17,45,26
+train,Q1,stacks_spectralSpace_common_generalization_or_disjoint_open_nhds,stacks_project,The Stacks Project,范畴与层论,1,9,36,true,80,0.5724,32,63,32
+train,Q2,alg_top_lemma71,algebraic_topology_i,Lectures on Algebraic Topology,代数拓扑,1,9,224,true,446,4.2275,54,277,312
+train,Q2,complex_var_two_circles_mobius_to_concentric,functions_of_a_complex_variable,Functions of a Complex Variable,分析,1,9,224,true,117,1.6209,35,62,32
+train,Q2,computation_isPushdown,theory_of_computation,Introduction to the Theory of Computation,计算理论,1,9,238,true,268,4.7692,31,85,71
+train,Q2,graph_theory_theorem_1_7_5_dependent_random_choice,graph_theory_and_additive_combinatorics,Graph Theory and Additive Combinatorics,组合与图论,1,9,210,true,57,0.5055,29,70,45
+train,Q2,high_dim_stats_lemma_1_5,high_dimensional_statistics,High-Dimensional Statistics,统计,1,9,235,true,212,6.8631,43,110,118
+train,Q2,low_rank_equation25_globalOptimality_from_fullEquation26Certificate,generalized_low_rank_models,Generalized Low Rank Models,优化与运筹,1,9,267,true,450,6.1224,89,230,152
+train,Q2,noncomm_alg_theorem_17_8_tsen,noncommutative_algebra,Noncommutative Algebra,代数,1,9,241,true,446,6.6077,66,193,90
+train,Q2,sparsity_proposition_1_8,optimizing_with_sparsity_inducing_penalties,Optimizing with Sparsity-Inducing Penalties,优化与运筹,1,9,274,true,279,2.8254,49,113,125
+train,Q2,stacks_lemma_034H,stacks_project,The Stacks Project,范畴与层论,1,9,247,true,98,1.401,42,91,172
+train,Q3,complex_var_mittag_leffler,functions_of_a_complex_variable,Functions of a Complex Variable,分析,1,9,289,true,351,4.186,60,263,106
+train,Q3,computation_pumping_lemma_for_cfls,theory_of_computation,Introduction to the Theory of Computation,计算理论,1,9,405,true,870,21.7654,48,484,65
+train,Q3,double_hecke_theorem_4_17_support_is_union_of_stabilizer_strata,double_hecke_algebras,Double Affine Hecke Algebras,表示论与代数,1,4,382,false,504,20.3053,76,323,119
+train,Q3,elliptic_theorem23_17,elliptic_curves,Elliptic Curves,算术几何与椭圆曲线,1,3,468,false,733,11.5522,264,429,213
+train,Q3,graph_theory_theorem_7_13_6_balog_szemeredi_gowers,graph_theory_and_additive_combinatorics,Graph Theory and Additive Combinatorics,组合与图论,1,8,404,true,459,5.4252,102,197,120
+train,Q3,high_dim_stats_theorem_2_4,high_dimensional_statistics,High-Dimensional Statistics,统计,1,9,375,true,376,3.0196,52,127,102
+train,Q3,low_rank_problem3_softThresholdedSVD_solution,generalized_low_rank_models,Generalized Low Rank Models,优化与运筹,1,5,452,false,530,18.8553,138,175,130
+train,Q3,noncomm_alg_theorem_24_6_warfield,noncommutative_algebra,Noncommutative Algebra,代数,1,5,479,true,1014,20.1488,185,416,183
+train,Q3,stacks_lemma_29_5,stacks_project,The Stacks Project,范畴与层论,1,1,391,false,937,24.6505,279,632,205
+test,Q1,arith_geom_northcott_25_18,introduction_to_arithmetic_geometry,Introduction to Arithmetic Geometry,算术几何与椭圆曲线,1,9,138,true,208,2.9297,47,141,130
+test,Q1,buildings_negativeCurvatureInequality,buildings,Buildings,代数,1,9,34,true,18,0.0728,13,17,10
+test,Q1,diff_analysis_proposition_16_2,differential_analysis,Differential Analysis,分析,1,9,116,true,81,0.9561,45,133,59
+test,Q1,lie_proposition_17_2,lie_groups_lie_algebras,Lie Groups and Lie Algebras,代数,1,9,39,true,78,0.4786,27,79,41
+test,Q1,number_theory_Theorem18_29,number_theory_i,Number Theory I,数论,1,9,42,true,30,0.1105,17,22,22
+test,Q1,pde_lemma_1_0_3,introduction_to_pdes,Introduction to Partial Differential Equations,偏微分方程,1,9,135,true,195,1.1386,28,99,70
+test,Q1,probability_deMoivreLaplace_limit_theorem,theory_of_probability,Theory of Probability,概率,1,9,82,true,120,0.5961,39,73,61
+test,Q1,submodular_proposition_11_1,learning_with_submodular_functions,Learning with Submodular Functions,优化与运筹,1,9,129,true,43,0.2647,24,31,18
+test,Q1,tensor_cat_maclane_strictness,tensor_categories,Tensor Categories,范畴与层论,1,8,117,true,410,8.2308,67,1381,56
+test,Q2,alg_comb_no_circulant_classical_hadamard_two_pow,algebraic_combinatorics,Algebraic Combinatorics,组合与图论,1,6,234,false,404,20.0001,127,423,125
+test,Q2,arith_geom_birationalEquivalent_iff_functionFields_isomorphic,introduction_to_arithmetic_geometry,Introduction to Arithmetic Geometry,算术几何与椭圆曲线,1,5,207,false,926,20.9251,153,514,261
+test,Q2,buildings_leftOperator_comp_rightOperator,buildings,Buildings,代数,1,4,215,false,511,15.6384,79,444,163
+test,Q2,diff_analysis_proposition_9_7,differential_analysis,Differential Analysis,分析,1,9,273,true,436,4.4556,113,328,232
+test,Q2,lie_lemma_15_18,lie_groups_lie_algebras,Lie Groups and Lie Algebras,代数,1,9,214,true,109,1.2759,34,92,49
+test,Q2,number_theory_Lemma19_5,number_theory_i,Number Theory I,数论,1,9,234,true,329,2.5522,69,260,115
+test,Q2,probability_lecture31_strongMarkovProperty,theory_of_probability,Theory of Probability,概率,1,8,243,true,962,11.6801,126,383,198
+test,Q2,submodular_proposition_8_5_decomposition_of_dualityGap,learning_with_submodular_functions,Learning with Submodular Functions,优化与运筹,1,9,233,true,190,2.5241,58,112,109
+test,Q2,tensor_cat_kronecker_matrix_eigenvalue,tensor_categories,Tensor Categories,范畴与层论,1,9,247,true,608,9.5238,133,317,159
+test,Q3,arith_geom_rationalMap_between_smoothProjectiveCurves_constant_or_surjective,introduction_to_arithmetic_geometry,Introduction to Arithmetic Geometry,算术几何与椭圆曲线,1,2,343,false,673,10.5503,303,529,263
+test,Q3,buildings_specialSubset_reverseInclusion_equiv_properParabolic_reverseInclusion,buildings,Buildings,代数,1,8,282,true,90,4.7806,21,66,50
+test,Q3,diff_analysis_theorem_11_17,differential_analysis,Differential Analysis,分析,1,8,296,true,915,10.1769,182,515,188
+test,Q3,lie_proposition_1_18,lie_groups_lie_algebras,Lie Groups and Lie Algebras,代数,1,7,312,true,878,20.8179,130,1357,214
+test,Q3,lie_theorem_18_9,lie_groups_lie_algebras,Lie Groups and Lie Algebras,代数,1,5,366,true,1108,19.3774,175,3278,172
+test,Q3,pde_classMeeting21_proposition_2_0_2,introduction_to_pdes,Introduction to Partial Differential Equations,偏微分方程,1,9,331,true,437,5.6612,102,198,141
+test,Q3,probability_kolmogorov_three_series,theory_of_probability,Theory of Probability,概率,1,6,407,true,943,18.742,202,316,363
+test,Q3,submodular_proposition_10_4,learning_with_submodular_functions,Learning with Submodular Functions,优化与运筹,1,9,407,true,393,8.8727,63,194,112
+test,Q3,tensor_cat_quasi_fiber_functor_unique_up_to_twisting,tensor_categories,Tensor Categories,范畴与层论,1,2,487,false,520,15.4687,151,510,266

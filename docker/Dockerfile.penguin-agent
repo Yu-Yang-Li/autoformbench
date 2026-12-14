@@ -1,0 +1,42 @@
+# Optional PenguinHarness preinstalled agent base image layered cleanly over the
+# official AutoformBench agent image (Lean 4.32.2 + Mathlib 905b9581 + REPL + Loogle).
+#
+# Note: PenguinHarness's shared Harbor adapter (`agents/penguin_agent:PenguinAgent`)
+# can also run directly on the stock `autoformbench-agent` image via `--ak install_bundle=...`.
+# Build this image when you want Node.js and `@prismshadow/penguin-cli` baked in up front.
+
+ARG AGENT_IMAGE=autoformbench-agent:lean4.32.2-mathlib-905b9581
+FROM ${AGENT_IMAGE}
+
+ARG NODE_VERSION=24.18.0
+ARG NODE_DIST_URL=https://nodejs.org/dist
+ARG PENGUIN_VERSION=0.2.18
+ARG NPM_REGISTRY=https://registry.npmjs.org
+
+USER root
+ENV HOME=/root
+
+RUN set -eux; \
+    arch="$(dpkg --print-architecture)"; \
+    case "${arch}" in \
+      amd64) node_arch="x64" ;; \
+      arm64) node_arch="arm64" ;; \
+      *) echo "Unsupported architecture: ${arch}" >&2; exit 1 ;; \
+    esac; \
+    mkdir -p /opt/penguin-bench/node /opt/penguin-bench/npm /opt/penguin-bench/bin; \
+    curl -fsSL --retry 3 "${NODE_DIST_URL}/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-${node_arch}.tar.xz" \
+      | tar -xJ -C /opt/penguin-bench/node --strip-components=1; \
+    PATH="/opt/penguin-bench/node/bin:${PATH}" \
+      npm install --prefix /opt/penguin-bench/npm -g --ignore-scripts \
+      --registry "${NPM_REGISTRY}" "@prismshadow/penguin-cli@${PENGUIN_VERSION}"; \
+    ln -sf /opt/penguin-bench/npm/lib/node_modules/@prismshadow/penguin-cli/dist/penguin.js \
+      /opt/penguin-bench/bin/penguin; \
+    chmod -R a+rX /opt/penguin-bench; \
+    /opt/penguin-bench/node/bin/node --version; \
+    PATH="/opt/penguin-bench/node/bin:${PATH}" /opt/penguin-bench/bin/penguin --version
+
+# Keep Node/Penguin out of default agent PATH so task shell commands keep the
+# stock AutoformBench Lean toolchain unmodified (matches PenguinAgent conventions).
+USER agent
+ENV HOME=/home/agent
+WORKDIR /app
